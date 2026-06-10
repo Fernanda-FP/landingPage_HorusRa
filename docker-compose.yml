@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  horus-landing:
+    container_name: horus_landing_page
+    build: 
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8080:80"
+    restart: unless-stopped
+    environment:
+      - NODE_ENV=production

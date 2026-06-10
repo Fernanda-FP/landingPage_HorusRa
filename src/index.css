@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Marcellus&display=swap');
+@import "tailwindcss";
+
+@theme {
+  /* Cores da Marca Hórus-Rá */
+  --color-dark-plum: #4C264F;
+  --color-grape-purple: #67286B;
+  --color-deep-lilac: #9F61A4;
+  --color-golden: #B89434;
+  --color-light-gold: #E0B74E;
+  
+  /* Cores da Tecnologia (Combinando com a Imagem de Biometria) */
+  --color-tech-cyan: #0EDDEB; /* O Cyan holográfico da imagem */
+  
+  --font-sans: 'Inter', sans-serif;
+  --font-logo: 'Marcellus', serif;
+
+  /* Animações Avançadas */
+  --animate-matrix: matrix 60s linear infinite;
+  --animate-typewriter: typewriter 2.5s steps(30) forwards;
+  --animate-blink: blink 1s infinite;
+  --animate-scan-tech: scan-tech 3s linear infinite;
+  --animate-pulse-cyan: pulse-cyan 3s infinite;
+}
+
+/* Criando o Fundo Cyber Pattern que se move (Matrix) */
+@keyframes matrix {
+  0% { background-position: 0 0; }
+  100% { background-position: 1000px 1000px; }
+}
+
+/* Criando o efeito de digitação */
+@keyframes typewriter {
+  from { width: 0; }
+  to { width: 100%; }
+}
+
+/* Piscada do cursor de digitação */
+@keyframes blink {
+  50% { border-color: transparent; }
+}
+
+/* Scanner técnico com a cor Cyan */
+@keyframes scan-tech {
+  0% { transform: translateY(-100%); }
+  100% { transform: translateY(100%); }
+}
+
+/* Brilho pulsante em Cyan */
+@keyframes pulse-cyan {
+  0%, 100% { box-shadow: 0 0 15px 1px rgba(14, 221, 235, 0.4); }
+  50% { box-shadow: 0 0 25px 4px rgba(14, 221, 235, 0.7); }
+}
+
+/* Utilidade para o padrão de grade cibernética no fundo */
+.bg-cyber-pattern {
+  background-size: 80px 80px;
+  background-image: 
+    linear-gradient(to right, rgba(76, 38, 79, 0.1) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(14, 221, 235, 0.1) 1px, transparent 1px);
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  color: #1A1A1A;
+  background-color: #FFFFFF;
+}
